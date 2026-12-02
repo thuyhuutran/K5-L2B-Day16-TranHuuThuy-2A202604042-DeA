@@ -1,0 +1,9 @@
+# Du lieu tho (khong commit)
+data/
+results/
+*.pth
+*.pt
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
